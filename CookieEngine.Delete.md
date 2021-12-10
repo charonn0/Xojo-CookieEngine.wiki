@@ -10,9 +10,6 @@
 |----|----|-------|
 |Index|Integer|The index of the cookie to be deleted.|
 
-## Return value
-Returns `True` if the operation succeeded. This method does not update [`LastError`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError).
-
 ## Remarks
 Removes the specified cookie.
 
