@@ -1,0 +1,14 @@
+# [CookieEngine](https://github.com/charonn0/Xojo-CookieEngine/wiki/CookieEngine).DeleteExpired
+
+## Method Signature
+```xojo
+ Sub DeleteExpired()
+```
+
+## Remarks
+Removes all expired cookies.
+
+## See also
+* [Delete](https://github.com/charonn0/Xojo-CookieEngine/wiki/CookieEngine.Delete)
+* [DeleteAll](https://github.com/charonn0/Xojo-CookieEngine/wiki/CookieEngine.DeleteAll)
+* [DeleteSession](https://github.com/charonn0/Xojo-CookieEngine/wiki/CookieEngine.DeleteSession)
