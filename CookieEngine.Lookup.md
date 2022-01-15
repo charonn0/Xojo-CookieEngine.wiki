@@ -16,7 +16,7 @@
 The index of the next cookie in the list that matches the parameters, or `-1` if no more cookies match.
 
 ## Remarks
-Locates the index of the cookie matching the `CookieName` and `CookieDomain` parameters. To continue searching from a previous index specify the `StartWith` parameter. If `CookieDomain` is `""` then all domains match. If `CookieName` is `""` then all cookies for `CookieDomain match.
+Locates the index of the cookie matching the `CookieName` and `CookieDomain` parameters. To continue searching from a previous index specify the `StartWith` parameter. If `CookieDomain` is `""` then all domains match. If `CookieName` is `""` then all cookies for `CookieDomain` match.
 
 ## Example
 This example collects the names and values of all cookies for `www.example.com` into a `Dictionary`:
