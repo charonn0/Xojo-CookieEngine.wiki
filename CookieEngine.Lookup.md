@@ -23,12 +23,12 @@ This example collects the names and values of all cookies for `www.example.com` 
 
 ```xojo
   Dim engine As New CookieEngine ' assume cookies are already loaded
-  Dim index As Integer = engine.Lookup("", "www.example.com")
+  Dim index As Integer = engine.Lookup("", "www.example.com") ' find the first matching cookie
   Dim cookies As New Dictionary
   Do Until index = -1
     Dim name As String = engine.Name(index)
     Dim value As String = engine.Value(index)
     cookies.Value(name) = value
-    index = engine.Lookup("", "www.example.com", index + 1)
+    index = engine.Lookup("", "www.example.com", index + 1) ' find the next matching cookie
   Loop
 ```
