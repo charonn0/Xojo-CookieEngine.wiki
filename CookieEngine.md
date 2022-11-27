@@ -1,5 +1,5 @@
 ## Class declaration
-```xojo
+```realbasic
  Public Class CookieEngine
 ```
 

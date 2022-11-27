@@ -1,7 +1,7 @@
 # [CookieEngine](https://github.com/charonn0/Xojo-CookieEngine/wiki/CookieEngine).SetCookie
 
 ## Method Signature
-```xojo
+```realbasic
  Sub SetCookie(Name As String, Value As String, Domain As String, Optional Expires As Date, Optional Path As String)
 ```
 

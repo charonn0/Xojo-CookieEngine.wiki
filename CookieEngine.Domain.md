@@ -1,7 +1,7 @@
 # [CookieEngine](https://github.com/charonn0/Xojo-CookieEngine/wiki/CookieEngine).Domain
 
 ## Method Signature
-```xojo
+```realbasic
  Function Domain(Index As Integer) As String
 ```
 

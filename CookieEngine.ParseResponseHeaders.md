@@ -1,7 +1,7 @@
 # [CookieEngine](https://github.com/charonn0/Xojo-CookieEngine/wiki/CookieEngine).ParseResponseHeaders
 
 ## Method Signatures
-```xojo
+```realbasic
  Sub ParseResponseHeaders(URL As String, ResponseHeaders As InternetHeaders)
  Sub ParseResponseHeaders(URL As String, ResponseHeaders As Iterable) ' Xojo 2018r4 and newer only
 ```

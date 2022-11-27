@@ -1,7 +1,7 @@
 # [CookieEngine](https://github.com/charonn0/Xojo-CookieEngine/wiki/CookieEngine).GenerateRequestHeader
 
 ## Method Signature
-```xojo
+```realbasic
  Function GenerateRequestHeader(URL As String) As String
 ```
 
@@ -16,7 +16,7 @@ A string containing all non-expired cookies for the domain name specified in the
 ## Remarks
 Generates an HTTP request header field for the specified URL. Use the return value to set the Cookie header in your HTTP request:
 
-```xojo
+```realbasic
  MyURLConnection.RequestHeader("Cookie") = ReturnValue
   '  or
  MyHTTPSocket.SetRequestHeader("Cookie", ReturnValue)

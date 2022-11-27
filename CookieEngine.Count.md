@@ -1,7 +1,7 @@
 # [CookieEngine](https://github.com/charonn0/Xojo-CookieEngine/wiki/CookieEngine).Count
 
 ## Property declaration
-```xojo
+```realbasic
  Dim Count As Integer
 ```
 

@@ -1,7 +1,7 @@
 # [CookieEngine](https://github.com/charonn0/Xojo-CookieEngine/wiki/CookieEngine).Expires
 
 ## Method Signatures
-```xojo
+```realbasic
  Function Expires(Index As Integer) As Date
  Sub Expires(Index As Integer, Assigns NewExpiry As Date)
 ```

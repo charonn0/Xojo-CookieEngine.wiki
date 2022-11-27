@@ -1,7 +1,7 @@
 # [CookieEngine](https://github.com/charonn0/Xojo-CookieEngine/wiki/CookieEngine).DeleteExpired
 
 ## Method Signature
-```xojo
+```realbasic
  Sub DeleteExpired()
 ```
 

@@ -1,7 +1,7 @@
 # [CookieEngine](https://github.com/charonn0/Xojo-CookieEngine/wiki/CookieEngine).Lookup
 
 ## Method Signature
-```xojo
+```realbasic
  Function Lookup(CookieName As String, CookieDomain As String, StartWith As Integer = 0) As Integer
 ```
 
@@ -21,7 +21,7 @@ Locates the index of the cookie matching the `CookieName` and `CookieDomain` par
 ## Example
 This example collects the names and values of all cookies for `www.example.com` into a `Dictionary`:
 
-```xojo
+```realbasic
   Dim engine As New CookieEngine ' assume cookies are already loaded
   Dim index As Integer = engine.Lookup("", "www.example.com") ' find the first matching cookie
   Dim cookies As New Dictionary
