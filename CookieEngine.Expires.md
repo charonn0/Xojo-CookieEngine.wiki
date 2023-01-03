@@ -15,7 +15,7 @@
 ### `Expires(Integer, Assigns Date)`
 |Name|Type|Comment|
 |----|----|-------|
-|Index|Integer|The index of the cookie whose expiration date is to be read.|
+|Index|Integer|The index of the cookie whose expiration date is to be updated.|
 |NewExpiry|Date|The new expiration date of the cookie.|
 
 ## Return value
