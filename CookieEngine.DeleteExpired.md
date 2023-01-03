@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-Removes all expired cookies.
+Removes all cookies with an expiration date in the past.
 
 ## See also
 * [Delete](https://github.com/charonn0/Xojo-CookieEngine/wiki/CookieEngine.Delete)
