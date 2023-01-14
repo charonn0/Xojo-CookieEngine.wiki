@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-Removes all cookies that expire at the send of the current "session".
+Removes all cookies that expire at the end of the current "session".
 
 ## See also
 * [Delete](https://github.com/charonn0/Xojo-CookieEngine/wiki/CookieEngine.Delete)
